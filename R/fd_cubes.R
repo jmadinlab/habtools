@@ -60,7 +60,7 @@ fd_cubes <- function(data, lvec = NULL, plot = FALSE, keep_data = FALSE, scale =
   }
 
   # some checks
-  if (min(lvec) < res){
+  if (L0 < res){
     message("The smallest scale included in lvec is smaller than the resolution. Consider adjusting lvec.")
   }
   if (max(lvec) < Lmax){
